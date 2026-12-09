@@ -1,20 +1,20 @@
 {
-  "name": "ekispert",
-  "package": "ekispert",
-  "version": "1.0.0",
-  "title": "مكتبة ekispert — مكتبة ekispert للغة APL للغة APL",
-  "description": "مكتبة ekispert للغة APL. كلمات عربية للغة APL تلف حزمة ekispert.",
-  "entry": "ekispert_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ekispert"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ekispert"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ekispert"
+ "name": "ekispert",
+ "package": "ekispert",
+ "version": "1.0.0",
+ "title": "مكتبة ekispert للغة APL",
+ "description": "مكتبة ekispert للغة APL. كلمات عربية للغة APL تلف حزمة ekispert.",
+ "entry": "ekispert_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ekispert"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ekispert"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ekispert"
 }
