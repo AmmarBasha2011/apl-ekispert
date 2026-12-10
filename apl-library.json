@@ -3,7 +3,7 @@
  "package": "ekispert",
  "version": "1.0.0",
  "title": "مكتبة ekispert للغة APL",
- "description": "مكتبة ekispert للغة APL. كلمات عربية للغة APL تلف حزمة ekispert.",
+ "description": "تخطيط مسارات النقل عبر Ekispert بأسماء عربية: البحث الجغرافي عن المحطات وإرسال الطلبات.",
  "entry": "ekispert_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
